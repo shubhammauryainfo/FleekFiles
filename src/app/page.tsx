@@ -359,9 +359,7 @@ export default function HomePage() {
                   <FiArrowRight className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" />
                 </button>
               </Link>
-              <button className="text-gray-600  px-8 py-4 border border-gray-300 rounded-xl hover:border-teal-400 hover:text-teal-600 transition-colors">
-                Watch Demo
-              </button>
+           
             </div>
           </div>
         </div>
